@@ -1,1 +1,1 @@
-Welcome to the Renamer-tiny wiki!
+Welcome to the Renamer wiki!
